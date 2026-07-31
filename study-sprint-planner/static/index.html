@@ -1,5 +1,0 @@
-<!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Study Sprint Planner</title><link rel="stylesheet" href="/style.css"></head>
-<body><main class="wrap"><header><span class="badge">AI駆動開発デモ</span><h1>Study Sprint Planner</h1><p>テーマ、時間、難易度から学習計画を自動生成します。</p></header>
-<div class="grid"><section class="panel dark"><h2>入力</h2><form id="planner"><label>学習テーマ<input id="topic" value="データベース設計" maxlength="80" required></label><label>使える時間（分）<input id="minutes" type="number" value="45" min="15" max="240" required></label><label>難易度<select id="level"><option>入門</option><option>標準</option><option>発展</option></select></label><button>計画を生成</button></form></section>
-<section class="panel result"><div class="result-head"><h2>出力された学習計画</h2><span id="total">45分</span></div><div id="steps"></div><aside>処理内容: 入力時間を「理解35%・演習45%・振り返り20%」に配分し、難易度に応じて内容を変えます。</aside></section></div></main><script src="/app.js"></script></body></html>
